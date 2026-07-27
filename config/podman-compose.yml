@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  postgres:
+    image: docker.io/pgvector/pgvector:pg16
+    container_name: spm-postgres
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: spm_db
+      POSTGRES_USER: spm_user
+      POSTGRES_PASSWORD: spm_password
+    volumes:
+      - spm_pg_data:/var/lib/postgresql/data
+volumes:
+  spm_pg_data:
