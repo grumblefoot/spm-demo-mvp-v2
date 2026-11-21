@@ -4,8 +4,8 @@ from database.rag_engine import add_memory
 class MonologueParser:
     def __init__(self, character_id: str):
         self.character_id = character_id.lower().strip()
-        self.start_tag = "<ctrl94>"
-        self.end_tag = "</ctrl94>"
+        self.start_tag = "<thinking>"
+        self.end_tag = "</thinking>"
         self.state = "OUTSIDE"  # "OUTSIDE" or "INSIDE"
         self.buffer = ""
         self.monologue_buffer = ""

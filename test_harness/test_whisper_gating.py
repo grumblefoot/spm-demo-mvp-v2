@@ -55,7 +55,7 @@ def run_unit_tests():
     
     # Process text chunk by chunk
     part1 = parser.process_chunk("Hello world! <ctrl")
-    part2 = parser.process_chunk("94>I am plotting my escape.</ctrl94> Let's go.")
+    part2 = parser.process_chunk("thinking>I am plotting my escape.</ctrlthinking> Let's go.")
     part3 = parser.finalize()
     
     full_output = part1 + part2 + part3

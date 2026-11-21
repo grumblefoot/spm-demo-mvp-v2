@@ -4,7 +4,7 @@ services:
     image: docker.io/pgvector/pgvector:pg16
     container_name: spm-postgres
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"
     environment:
       POSTGRES_DB: spm_db
       POSTGRES_USER: spm_user
